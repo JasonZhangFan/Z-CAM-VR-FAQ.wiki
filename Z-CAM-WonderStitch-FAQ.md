@@ -1,6 +1,6 @@
 ![Z CAM WonderStitch](https://fb-s-a-a.akamaihd.net/h-ak-fbx/v/t31.0-8/18238161_10212938080993718_136315163448122104_o.jpg?oh=6938bee4e2f6fb5e7a6bf02ca64100bb&oe=59B99F2C&__gda__=1505181426_4e7b6c5d0773a7035a3029be50164a56)
 
-Z CAM WonderStitch is the world's first commercial optical flow based software open for sale. The software works closely with Z CAM produced hardware to provide automatic but seamless stitching experience for users. Here is the FAQ for WonderStitch. Here I will use WS for WonderStitch.
+Z CAM WonderStitch is the world's first commercial optical flow based software open for sale. The software works closely with Z CAM produced hardware to provide automatic and seamless stitching experience for users. Here is the FAQ for WonderStitch. Here I will use WS for WonderStitch.
 
 1. Is WS optical flow based? 
 
