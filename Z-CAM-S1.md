@@ -30,6 +30,27 @@ Optical Flow based Wonderstitch software as an additional package.
 
 Rich API for third party application.
 
+FAQ
+
+1. How to restore networks settings if I didn't setup it well by chance?
+   Holding the record button for a few seconds it will restore settings.(In next release it will work but currently it has bugs). So if this doesn't work please do:
+
+   There are quite a few people running into the problem of switching networks modes. Here is the standard procedure to get it back:
+
+    a. Connecting the camera directly to computer and make sure wifi is disabled. Open Z CAM Controller to check which one is found in app.
+
+    b. Use bonjourbrowser to confirm the result: IP address ranging in 10.98.32.xx
+
+    c. Then close app, power off camera and plug off the Ethernet cable.
+
+    d. Get a router which doesn't connect to any other devices connected to the camera. Get your computer connected to the router.
+
+    e. Use bonjourbrowser to check the camera IP of the cameras not found in previous connection. Write done the up address and use Z CAM Controller to add these cameras manually if it's not automatically found.
+
+    f. Set these cameras' network mode to direct and power off the camera with power button.
+    
+    g. Right now all of them are in direct mode and you can use Ethernet cable to connect the camera to computer directly.
+
 
 
  
