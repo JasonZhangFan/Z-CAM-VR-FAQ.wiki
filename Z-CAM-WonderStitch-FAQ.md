@@ -32,6 +32,9 @@ Z CAM WonderStitch is the world's first commercial optical flow based software o
 
   f. Flares. When pointing the camera to the sun in a special angle, because of the input ray angle, the whole lens will be washed out with diffusing reflection and this creates problem for optical flow.
 
+5. Is there a plan for GPU?
+
+Yes. We are working on both Nvidia and AMD solutions. Because AMD is using opencl and Nvidia is using Cuda, we have separate team for different platforms. It's going to be supported shortly but not simultaneously.
   
 
 
