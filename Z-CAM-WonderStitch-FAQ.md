@@ -20,7 +20,7 @@ Z CAM WonderStitch is the world's first commercial optical flow based software o
 
  There are many reasons for artifacts from WS comparing to traditional stitching methods. In short, optical flow is a way for interpolating pixels. So basically each pixel is regenerated instead of using the original ones. Right now we use facebook's optical flow for stitching, which is state of art stitching algorithm and there's benchmark showing that it's one of the best optical flow methods. Even though, the accuracy isn't enough to get every pixel correctly calculated. We spent a lot of efforts to polish firmware and software to make it better. Some known limitation here:
 
-  a. Over exposed area. This creates misunderstanding for algorithms when searching for the pixel on the other cameras. So when using optical flow based stitching, normally please try not having moving objects crossing the over exoposed area.
+  a. Over exposed area. This creates misunderstanding for algorithms when searching for the pixel on the other cameras. So when using optical flow based stitching, normally please try not having moving objects crossing the over exposed area.
   
   b. Very thin line pairs. Because of the accuracy limitation of optical flow, very thin lines will be difficult for stitching just because it will be difficult to judge which pixel is the one we want. Because Z CAM 360 cameras are based on fisheye lenses, it will be more challenging to have these pattern at zenith/nadir. This will not just affect the pixels there but also the objects close to it because the difference will be averaged to the whole image.
 
