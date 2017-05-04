@@ -51,6 +51,14 @@ FAQ
     
     g. Right now all of them are in direct mode and you can use Ethernet cable to connect the camera to computer directly.
 
+2. S1 is hot, shall I worry about it?
+
+We do passive heat dispatching so it's designed to be like this. We have long term recording test for it with temperature up to 40 degree Celsius in chamber. It works fine for hours.
+
+3. Is flat 18650 battery supported?
+
+No.
+
 
 
  
