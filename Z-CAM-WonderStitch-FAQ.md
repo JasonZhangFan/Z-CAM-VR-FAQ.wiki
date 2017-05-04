@@ -1,3 +1,5 @@
+![Z CAM WonderStitch](https://fb-s-a-a.akamaihd.net/h-ak-fbx/v/t31.0-8/18238161_10212938080993718_136315163448122104_o.jpg?oh=6938bee4e2f6fb5e7a6bf02ca64100bb&oe=59B99F2C&__gda__=1505181426_4e7b6c5d0773a7035a3029be50164a56)
+
 Z CAM WonderStitch is the world's first commercial optical flow based software open for sale. The software works closely with Z CAM produced hardware to provide automatic but seamless stitching experience for users. Here is the FAQ for WonderStitch. Here I will use WS for WonderStitch.
 
 1. Is WS optical flow based? 
@@ -11,6 +13,26 @@ Z CAM WonderStitch is the world's first commercial optical flow based software o
 3. What's the advantages for WS VS traditional stitching methods?
   
  Optical flow isn't magic and it has it's advantages and disadvantages. Basically Optical Flow deals with the scene that there's both very close and far objects better than traditional methods. But optical flow in WS right now is global, so you can't adjust it when you observe some artifacts. That's why we introduced a new stitching method "Fast" which only deals with the seam. With this method if people place movements out of the seam the stitching may work pretty well and shoot very close seam without artifacts. The trade off is exposure and camera setup. Full pixel optical flow will get the exposure difference averaged with all pixels so it has larger exposure tolerance. Well, it's just a new tool for user to try for better contents.
+
+ Because of the whole pixel calculation, WS handles rolling shutter much better and it won't break the image with seams.
+
+4. Why there's artifacts?
+
+ There are many reasons for artifacts from WS comparing to traditional stitching methods. In short, optical flow is a way for interpolating pixels. So basically each pixel is regenerated instead of using the original ones. Right now we use facebook's optical flow for stitching, which is state of art stitching algorithm and there's benchmark showing that it's one of the best optical flow methods. Even though, the accuracy isn't enough to get every pixel correctly calculated. We spent a lot of efforts to polish firmware and software to make it better. Some known limitation here:
+
+  a. Over exposed area. This creates misunderstanding for algorithms when searching for the pixel on the other cameras. So when using optical flow based stitching, normally please try not having moving objects crossing the over exoposed area.
+  
+  b. Very thin line pairs. Because of the accuracy limitation of optical flow, very thin lines will be difficult for stitching just because it will be difficult to judge which pixel is the one we want. Because Z CAM 360 cameras are based on fisheye lenses, it will be more challenging to have these pattern at zenith/nadir. This will not just affect the pixels there but also the objects close to it because the difference will be averaged to the whole image.
+
+  c. Mirrors or reflective area.This creates confusion between cameras. The two cameras see different thing in the mirror so it doesn't know how to "stitch".
+  
+  d. very thin and close objects between cameras. This will create overlap issue. Just like you use your hand to make a circle and observe the objects with left/right eye. You will find out that left/right eye sees different stuff and it's difficult to stitch as they don't have similarities. This contributes to the "halo" you see. To solve it you may need to have infinity cameras. Theoretically the more cameras the better but camera itself has size so we are still in seek of the best practical solution.
+
+  e. moving objects crossing complicated area. The edge of moving objects may not be distinguished with the backgrounds and it created confusion to the algorithm. Theoretically green screen or pure color backgrounds are preferred.
+
+  f. Flares. When pointing the camera to the sun in a special angle, because of the input ray angle, the whole lens will be washed out with diffusing reflection and this creates problem for optical flow.
+
+  
 
 
 
