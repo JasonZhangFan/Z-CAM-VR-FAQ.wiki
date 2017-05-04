@@ -12,7 +12,7 @@ Camera Spec:
 
 Integrated Gigabit Switch for network streaming and remote control.
 
-Pixel level Z CAM sync technology.
+Pixel level Z CAM Sync technology.
 
 Coordinated Auto Exposure and Auto White Balance which enables high quality automatic shooting for professionals.
 
