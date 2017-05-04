@@ -62,9 +62,14 @@ No.
 4. What's suggested settings for live streaming:
 
 a. It's suggested to use coordinated AE which will have all sensors running in the same tempo. 
-b. Co-AE may need to set tolerance to medium or none which will have different exposure gap among cameras. This differs according to scene.
+
+b. Co-AE may need to set tolerance to medium or none which will have different exposure gap among cameras. This differs 
+according to scene.
+
 c. Co-AWB needs to be set with tolerance-none.
+
 d. You can set maximum ISO to make sure it won't run too high iso.
+
 
 
 
