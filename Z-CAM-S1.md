@@ -12,6 +12,8 @@ Camera Spec:
 
 4 x 2.7K@60fps per sensor output
 
+Stitched 6K@30fps or 4K@60fps.
+
 Integrated Gigabit Switch for network streaming and remote control.
 
 Pixel level Z CAM Sync technology.
