@@ -26,6 +26,8 @@ True 4K live stream software Wonderlive with single ethernet cable for free.
 
 Optical Flow based Wonderstitch software as an additional package.
 
+Rich API for third party application.
+
 
 
  
