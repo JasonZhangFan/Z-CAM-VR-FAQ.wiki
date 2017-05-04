@@ -8,6 +8,8 @@ Camera Spec:
 
 4 x 2880x2880@30fps per sensor output(Full image circle)
 
+Stitched output will be 5.6K@30fps.
+
 Integrated Gigabit Switch for network streaming and remote control.
 
 Pixel level Z CAM Sync technology.
