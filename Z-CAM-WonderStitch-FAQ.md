@@ -36,6 +36,10 @@ Z CAM WonderStitch is the world's first commercial optical flow based software o
 
 Yes. We are working on both Nvidia and AMD solutions. Because AMD is using opencl and Nvidia is using Cuda, we have separate team for different platforms. It's going to be supported shortly but not simultaneously.
   
+6. What's Fast mode for WS?
+
+It's seam stitching. For the first version we do fixed area optical flow.Because less area is covered by optical flow it's faster than full pixel optical flow. The other benefit it brings in is that the non-optical flow area will not be affected by stitching so there won't be artifacts. The problem it may have is the brightness adjustment. Full pixel optical flow will have better brightness adjustment. So if you want to use fast mode for stitching, it's suggested to set white balance tolerance and exposure tolerance to none.
+
 
 
 
