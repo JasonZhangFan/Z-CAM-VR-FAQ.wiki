@@ -73,23 +73,7 @@ d. You can set maximum ISO to make sure it won't run too high iso.
 
 5. What's meaning of LED indicator?
 
-                    Green                                 Red
-
-IDLE                ON                                    OFF
-
-Recording           Blink slowly                          OFF
-
-Clear Setting       2x Fast + 1x Slow                     OFF
-              
-No Card             OFF                                   ON
-
-Card full           OFF                                   Blink slowly
-
-Low power           OFF                                   2 x Fast + 1 x Slow
-
-Error               Rapid
-
- 
+ ![](https://1drv.ms/i/s!Aj7UzjASpHA0tG1kDyy5ztZAv_BW)
 Only Low power will be for LED A and the rest will indicate the dedicate sensor.
 
 
