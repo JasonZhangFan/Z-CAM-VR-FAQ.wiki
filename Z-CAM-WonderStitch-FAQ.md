@@ -40,6 +40,8 @@ Yes. We are working on both Nvidia and AMD solutions. Because AMD is using openc
 
 It's seam stitching. For the first version we do fixed area optical flow.Because less area is covered by optical flow it's faster than full pixel optical flow. The other benefit it brings in is that the non-optical flow area will not be affected by stitching so there won't be artifacts. The problem it may have is the brightness adjustment. Full pixel optical flow will have better brightness adjustment. So if you want to use fast mode for stitching, it's suggested to set white balance tolerance and exposure tolerance to none.
 
+With GPU acceleration(Releasing in early June) it can be real time with GTX1080 level GPU cards.
+
 Next step will be more optimization and seam adjustment.
 
 
