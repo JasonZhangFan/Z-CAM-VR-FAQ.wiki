@@ -76,5 +76,8 @@ d. You can set maximum ISO to make sure it won't run too high iso.
  ![](https://www.facebook.com/photo.php?fbid=10213008997726592&set=gm.1665014363805361&type=3)
 Only Low power will be for LED A and the rest will indicate the dedicate sensor.
 
+6. Safe distance for S1?
+ 
+![WS Fast Mode with a girl standing at 40cm distance.](https://www.facebook.com/photo.php?fbid=10213112628877306&set=gm.1669173963389401&type=3)   
 
-   
+ This is done with WS Fast mode automatically and I think it can be closer.  
