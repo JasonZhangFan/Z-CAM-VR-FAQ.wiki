@@ -46,7 +46,6 @@ Next step will be more optimization and seam adjustment.
 
 
 
-
  
 
 
