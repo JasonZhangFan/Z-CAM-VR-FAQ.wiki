@@ -16,6 +16,9 @@ Z CAM WonderStitch is the world's first commercial optical flow based software o
 
  Because of the whole pixel calculation, WS handles rolling shutter much better and it won't break the image with seams.
 
+ Right now there's a balanced method for mono which do optical flow within limited area. This is the "Fast Mode" in WS. The advantage is the stitching area. All the artifacts with optical flow will be limited inside the stitching area. So it's good for designed scenes. When the whole camera is moving or there's close objects crossing the seam you will still find problems with this mode. Except for those problems of artifacts, Full Optical flow handles these moving scenes better. 
+
+
 **4. Why there's artifacts?**
 
  There are many reasons for artifacts from WS comparing to traditional stitching methods. In short, optical flow is a way for interpolating pixels. So basically each pixel is regenerated instead of using the original ones. Right now we use facebook's optical flow for stitching, which is state of art stitching algorithm and there's benchmark showing that it's one of the best optical flow methods. Even though, the accuracy isn't enough to get every pixel correctly calculated. We spent a lot of efforts to polish firmware and software to make it better. Some known limitation here:
