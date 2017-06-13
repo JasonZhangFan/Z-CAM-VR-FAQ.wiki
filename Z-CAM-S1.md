@@ -32,7 +32,7 @@ Rich API for third party application.
 
 FAQ
 
-1. How to restore networks settings if I didn't setup it well by chance?
+**1. How to restore networks settings if I didn't setup it well by chance?**
    Holding the record button for a few seconds it will restore settings.(In next release it will work but currently it has bugs). So if this doesn't work please do:
 
    There are quite a few people running into the problem of switching networks modes. Here is the standard procedure to get it back:
@@ -51,15 +51,15 @@ FAQ
     
     g. Right now all of them are in direct mode and you can use Ethernet cable to connect the camera to computer directly.
 
-2. S1 is hot, shall I worry about it?
+**2. S1 is hot, shall I worry about it?**
 
 We do passive heat dispatching so it's designed to be like this. We have long term recording test for it with temperature up to 40 degree Celsius in chamber. It works fine for hours.
 
-3. Is flat 18650 battery supported?
+**3. Is flat 18650 battery supported?**
 
 No.
 
-4. What's suggested settings for live streaming:
+**4. What's suggested settings for live streaming:**
 
 a. It's suggested to use coordinated AE which will have all sensors running in the same tempo. 
 
@@ -71,13 +71,22 @@ c. Co-AWB needs to be set with tolerance-none.
 d. You can set maximum ISO to make sure it won't run too high iso.
 
 
-5. What's meaning of LED indicator?
+**5. What's meaning of LED indicator?**
 
  ![LED Status](https://fb-s-b-a.akamaihd.net/h-ak-fbx/v/t31.0-8/18451497_10213008997726592_8465391839120482144_o.jpg?oh=552a4be5c3cce7fd49ea1f5148d7d8cb&oe=59DA0F56&__gda__=1507034623_cbe911622e8e0ca2b1b18a4decc62c35)
 Only Low power will be for LED A and the rest will indicate the dedicate sensor.
 
-6. Safe distance for S1?
+**6. Safe distance for S1?**
  
 ![WS Fast Mode with a girl standing at 20cm distance.](https://fb-s-d-a.akamaihd.net/h-ak-fbx/v/t31.0-8/18588852_10213112628877306_2062772461913522873_o.jpg?oh=ae00aa9f374eaf187b011492e7f05117&oe=59A34E51&__gda__=1504137464_5fc701803615434d6c3afe18381a8890)   
 
  This is done with WS Fast mode automatically.
+
+**7. Suggested settings for normal shooting?**
+
+If you are going to use WS or optical flow based algorithm it's suggested to set ERO to none and enable AE/AWB coordination. WB should be set to none tolerance as well.
+
+**8. ipad App supported?**
+
+Yes, and it's going to support dirty stitching for monitoring purpose.
+
