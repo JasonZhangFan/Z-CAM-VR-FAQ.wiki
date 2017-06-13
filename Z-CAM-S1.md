@@ -90,3 +90,7 @@ If you are going to use WS or optical flow based algorithm it's suggested to set
 
 Yes, and it's going to support dirty stitching for monitoring purpose.
 
+**8. What's exposure metering mode for Master?**
+
+It means that exposure metering will only check the scene by Master(Camera A). 
+
