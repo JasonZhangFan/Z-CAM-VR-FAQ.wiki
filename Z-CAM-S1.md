@@ -78,6 +78,6 @@ Only Low power will be for LED A and the rest will indicate the dedicate sensor.
 
 6. Safe distance for S1?
  
-![WS Fast Mode with a girl standing at 20cm distance.](https://www.facebook.com/photo.php?fbid=10213114278998558&set=p.10213114278998558&type=3)   
+![WS Fast Mode with a girl standing at 20cm distance.](https://drive.google.com/file/d/0B--UQmvbLtEoMjBCeUxfU0toYmc/view)   
 
  This is done with WS Fast mode automatically.
