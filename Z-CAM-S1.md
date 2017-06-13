@@ -73,7 +73,7 @@ d. You can set maximum ISO to make sure it won't run too high iso.
 
 5. What's meaning of LED indicator?
 
- ![](https://www.facebook.com/photo.php?fbid=10213008997726592&set=gm.1665014363805361&type=3)
+ ![LED Status](https://www.facebook.com/photo.php?fbid=10213008997726592&set=gm.1665014363805361&type=3)
 Only Low power will be for LED A and the rest will indicate the dedicate sensor.
 
 6. Safe distance for S1?
