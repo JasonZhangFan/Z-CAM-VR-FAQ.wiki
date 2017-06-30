@@ -8,7 +8,7 @@ Camera Spec:
 
 4 x 2880x2880@30fps per sensor output(Full image circle)
 
-Stitched output will be 5.6K@30fps.
+Stitched output will be 5.6K@30fps for mono or 5.6Kx5.6K@30fps for stereo.
 
 Integrated Gigabit Switch for network streaming and remote control.
 
