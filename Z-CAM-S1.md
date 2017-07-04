@@ -90,7 +90,15 @@ If you are going to use WS or optical flow based algorithm it's suggested to set
 
 Yes, and it's going to support dirty stitching for monitoring purpose.
 
-**8. What's exposure metering mode "Master"?**
+**9. What's exposure metering mode "Master"?**
 
 It means that exposure metering will only check the scene by Master(Camera A). 
+
+**10. In case there's corrupt file, what shall I do?**
+
+Normally, there's build-in automatic recovery algorithm inside. Every time you reboot the camera it will try to check and detect whether there's un-recovered data in SD cards and if there's it will try to recover. Normally if it's the problem of the card or file system it will be able to recover it.
+
+ 
+
+
 
