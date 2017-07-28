@@ -37,21 +37,21 @@ Z CAM WonderStitch is the world's first commercial optical flow based software o
 
 **5. Is there a plan for GPU?**
 
-Yes. We are working on both Nvidia and AMD solutions. Because AMD is using opencl and Nvidia is using Cuda, we have separate team for different platforms. It's going to be supported shortly but not simultaneously. 
+New version is with GPU support. **6. What's the speed of WS with GPU?**
 
-**6. What's the speed of WS with GPU?**
-
-With GTX1080 it's 1s per frame with S1 for full optical flow. GTX980 Ti around 1.25s per frame.
+With GTX1080 it's 1s per frame with S1 for full optical flow.New version will be faster. with GTX1080 it can do 2fps for S1 with full optical flow stitching.
   
 **7. What's Fast mode for WS?**
 
 It's seam stitching. For the first version we do fixed area optical flow.Because less area is covered by optical flow it's faster than full pixel optical flow. The other benefit it brings in is that the non-optical flow area will not be affected by stitching so there won't be artifacts. The problem it may have is the brightness adjustment. Full pixel optical flow will have better brightness adjustment. So if you want to use fast mode for stitching, it's suggested to set white balance tolerance and exposure tolerance to none.
 
-With GPU acceleration(Releasing in early June) it can be real time with GTX1080 level GPU cards.
+**8. What's Express mode for WS?**
 
-Next step will be more optimization and seam adjustment.
+It's multiband stitching. This is coming with WS for free. Coming release will have Nvidia VRWorks integration. In a lot of cases this mode works great. If you are using AVP for a long time you will acheive good result without working on templates at most time.
 
+**9. What's scene based optimization?**
 
+We found some reasons for the artifacts so we started to work on analysis of the scene. By analysing the video clip we may avoid some of them so with new firmware support we will be able to support it. You can try this feature to acheive better stitching results.
 
  
 
