@@ -51,7 +51,7 @@ It's multiband stitching. This is coming with WS for free. Coming release will h
 
 **9. What's scene based optimization?**
 
-We found some reasons for the artifacts so we started to work on analysis of the scene. By analysing the video clip we may avoid some of them so with new firmware support we will be able to support it. You can try this feature to acheive better stitching results.
+We found some causes for the artifacts so we started to work on analysis of the scene. By analyzing the video clips we may reduce some of them with new firmware support. You can try this feature to acheive better stitching results.
 
  
 
